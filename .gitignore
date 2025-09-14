@@ -1,0 +1,26 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE settings
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Maven/Gradle
+target/
+build/
+.gradle/
+
+# Logs
+*.log
+
+# Package archives
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
